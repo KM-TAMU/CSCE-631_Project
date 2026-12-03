@@ -1,0 +1,23 @@
+# Python and environment
+__pycache__/
+.env
+.venv/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# local worktrees live inside this folder
+.worktrees/
+
+# mock-model output
+results_mock/
+
+# local-only folders: documents, report and slide build files, and sample tests
+Project documents/
+Sample Test/
